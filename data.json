@@ -194,6 +194,18 @@
       "coursePrintFiles": [],
       "exercisePrintFiles": [],
       "date": "2026-11-20T22:09:50.133Z"
+    },
+    {
+      "id": "cours-3-les-modeles-de-conception-mx0k0xi9",
+      "title": "Cours 3 : les modèles de conception",
+      "unit": "u2",
+      "courseFile": "images/3APIC/cours-3-les-modeles-de-conception-mx0k0xi9-cours.PNG",
+      "exerciseFile": "images/3APIC/cours-3-les-modeles-de-conception-mx0k0xi9-exo.png",
+      "coursePrintFiles": [
+        "images/3APIC/cours-3-les-modeles-de-conception-mx0k0xi9-cours-photocopie-1.PNG"
+      ],
+      "exercisePrintFiles": [],
+      "date": "2026-11-28T15:18:00.486Z"
     }
   ],
   "units": {
