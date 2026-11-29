@@ -53,6 +53,18 @@
       "coursePrintFiles": [],
       "exercisePrintFiles": [],
       "date": "2026-11-20T22:39:43.151Z"
+    },
+    {
+      "id": "cours-1-la-notion-d-un-systeme-d-exploitation-mx1p5kv6",
+      "title": "Cours 1 : la notion d'un système d'exploitation",
+      "unit": "u-mx1p5kv6",
+      "courseFile": "images/1APIC/cours-1-la-notion-d-un-systeme-d-exploitation-mx1p5kv6-cours.PNG",
+      "exerciseFile": "images/1APIC/cours-1-la-notion-d-un-systeme-d-exploitation-mx1p5kv6-exo.png",
+      "coursePrintFiles": [
+        "images/1APIC/cours-1-la-notion-d-un-systeme-d-exploitation-mx1p5kv6-cours-photocopie-1.jpg"
+      ],
+      "exercisePrintFiles": [],
+      "date": "2026-11-29T10:29:17.003Z"
     }
   ],
   "2APIC": [
@@ -235,6 +247,10 @@
       {
         "id": "u-mx0ktjfj",
         "title": "Unite 1 - Séquence 2 : Le système d'exploitation réseau"
+      },
+      {
+        "id": "u-mx1p5kv6",
+        "title": "Unité 1 - Séquence 2 : Le système d'exploitation"
       }
     ],
     "2APIC": [
