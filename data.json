@@ -143,6 +143,19 @@
       "coursePrintFiles": [],
       "exercisePrintFiles": [],
       "date": "2026-11-28T15:41:36.558Z"
+    },
+    {
+      "id": "cours-2-le-partage-des-ressources-dans-un-reseau-local-mxtui4g7",
+      "title": "Cours 2 : Le partage des ressources dans un réseau local",
+      "unit": "u-mx0kvg1k",
+      "courseFile": "images/2APIC/cours-2-le-partage-des-ressources-dans-un-reseau-local-mxtui4g7-cours.jpeg",
+      "exerciseFile": "images/2APIC/cours-2-le-partage-des-ressources-dans-un-reseau-local-mxtui4g7-exo.jpeg",
+      "coursePrintFiles": [
+        "images/2APIC/cours-2-le-partage-des-ressources-dans-un-reseau-local-mxtui4g7-cours-photocopie-1.jpeg",
+        "images/2APIC/cours-2-le-partage-des-ressources-dans-un-reseau-local-mxtui4g7-cours-photocopie-2.jpeg"
+      ],
+      "exercisePrintFiles": [],
+      "date": "2026-12-19T03:18:20.687Z"
     }
   ],
   "3APIC": [
