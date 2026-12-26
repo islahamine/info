@@ -353,7 +353,12 @@
   const searchInput = document.getElementById('searchInput');
   const overlay = document.getElementById('overlay');
 
-  function unitsFor(level) { return (allData.units && allData.units[level]) || []; }
+  // Les unités « Contrôle… » passent toujours avant les autres.
+  function isControle(unit) { return /^\s*contr.{1,2}le/i.test(unit.title || ''); }
+  function unitsFor(level) {
+    const units = (allData.units && allData.units[level]) || [];
+    return [...units.filter(isControle), ...units.filter(u => !isControle(u))];
+  }
   function unitOf(level, c) {
     return unitsFor(level).find(u => u.id === c.unit) || { id: 'autres', title: c.subject || 'Autres cours' };
   }

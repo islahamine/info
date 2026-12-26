@@ -348,6 +348,13 @@
     return currentData.units[level];
   }
 
+  // Les unités « Contrôle… » passent toujours avant les autres.
+  function isControle(unit) { return /^\s*contr.{1,2}le/i.test(unit.title || ''); }
+  function sortedUnits(level) {
+    const units = unitsFor(level);
+    return [...units.filter(isControle), ...units.filter(u => !isControle(u))];
+  }
+
   function unitTitle(level, course) {
     const unit = unitsFor(level).find(u => u.id === course.unit);
     return unit ? unit.title : (course.subject || 'Unité non spécifiée');
@@ -356,7 +363,7 @@
   function populateUnits(selected) {
     const select = $('unit');
     select.innerHTML = '';
-    unitsFor($('level').value).forEach(u => {
+    sortedUnits($('level').value).forEach(u => {
       const opt = document.createElement('option');
       opt.value = u.id;
       opt.textContent = u.title;
@@ -366,7 +373,7 @@
     opt.value = '__new';
     opt.textContent = '➕ Nouvelle unité...';
     select.appendChild(opt);
-    const lessonUnits = unitsFor($('level').value).filter(u => u.id !== 'corrections');
+    const lessonUnits = sortedUnits($('level').value).filter(u => u.id !== 'corrections');
     if (selected && [...select.options].some(o => o.value === selected)) select.value = selected;
     else if (lessonUnits.length) select.value = lessonUnits[lessonUnits.length - 1].id;
     toggleNewUnit();
@@ -392,7 +399,7 @@
     const container = $('unitList');
     container.innerHTML = '';
     ['1APIC', '2APIC', '3APIC'].forEach(level => {
-      unitsFor(level).forEach(unit => {
+      sortedUnits(level).forEach(unit => {
         const row = document.createElement('div');
         row.className = 'course-row';
         row.innerHTML = `
