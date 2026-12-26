@@ -182,6 +182,16 @@
       ],
       "exercisePrintFiles": [],
       "date": "2026-12-19T03:18:20.687Z"
+    },
+    {
+      "id": "cours-1-echange-d-informations-a-travers-le-reseau-local-my4jra19",
+      "title": "Cours 1 : Echange d'informations à travers le réseau local",
+      "unit": "u-my4jra17",
+      "courseFile": "images/2APIC/cours-1-echange-d-informations-a-travers-le-reseau-local-my4jra19-cours.png",
+      "exerciseFile": "images/2APIC/cours-1-echange-d-informations-a-travers-le-reseau-local-my4jra19-exo.PNG",
+      "coursePrintFiles": [],
+      "exercisePrintFiles": [],
+      "date": "2026-12-26T15:01:07.543Z"
     }
   ],
   "3APIC": [
@@ -328,6 +338,10 @@
       {
         "id": "u-mx0kvg1k",
         "title": "Unite 1 - Séquence 2 : Le système d'exploitation réseau"
+      },
+      {
+        "id": "u-my4jra17",
+        "title": "Unité 2 : Echange d'informations"
       }
     ],
     "3APIC": [
